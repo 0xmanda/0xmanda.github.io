@@ -1,14 +1,30 @@
 Package: com.dedsec.fontchanger
 Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: DedSec
+Installed-Size: 524
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.dedsec.fontchanger_1.0.0_iphoneos-arm64.deb
+Size: 78816
+MD5sum: 4af5df18f9579e7afacb45229db4eec1
+SHA1: 18ff12975fee30b5bab1bc8a264286c74ef50a60
+SHA256: ba0854fde66e897f19442a0f15cd4b9732e9748fd3ae4e07919ab78d84fb4e96
+Section: Tweaks
+Description: System-wide custom font replacement for IOS.
+Author: DedSec
+Name: fontchanger
+
+Package: com.dedsec.fontchanger
+Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: DedSec
-Installed-Size: 492
+Installed-Size: 524
 Depends: mobilesubstrate, preferenceloader
 Filename: debs/com.dedsec.fontchanger_1.0.0_iphoneos-arm64e.deb
-Size: 57148
-MD5sum: 624ac5963c3d2e07de8d194d3a307488
-SHA1: e30f7cd62b197b28a99a8415d3a322fc0705befc
-SHA256: 59219e887c590eb9128658a49ec63dee3a9b1180857365b13f39d8242e5f96a5
+Size: 76916
+MD5sum: 7b9d332a1d96b5fe0c0dc8cf125b46f0
+SHA1: e90e715389700e9d414898f43a170cfc51ce4e11
+SHA256: 3d3134ee25751894eb3a4a4ed72eb4de89237c39ef09264afd4f3d627396dfa0
 Section: Tweaks
 Description: System-wide custom font replacement for IOS.
 Author: DedSec
