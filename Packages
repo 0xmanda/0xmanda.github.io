@@ -3,12 +3,12 @@ Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: DedSec
 Installed-Size: 524
-Depends: mobilesubstrate, preferenceloader
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Filename: debs/com.dedsec.fontchanger_1.0.0_iphoneos-arm.deb
-Size: 78908
-MD5sum: d1289940e9320a81676c076632272c0a
-SHA1: b293dc1ab75ef297dfe06c5aa6bf5c2c7c6ff96d
-SHA256: cca4f09431aabcc505d34189dc869dad797d0dea2b74f73a4509efb98e295859
+Size: 77032
+MD5sum: d1580ffeceb20fa985abfd14ee4a8bb5
+SHA1: d0170a5db6de82257603a7f7b0aea28ee65db628
+SHA256: 37c1aaec4f0ad6b5b75f7cad7ff9819c5108c22644406920c6efa19d487bbeca
 Section: Tweaks
 Description: System-wide custom font replacement for IOS.
 Author: DedSec
@@ -20,12 +20,12 @@ Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: DedSec
 Installed-Size: 524
-Depends: mobilesubstrate, preferenceloader
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Filename: debs/com.dedsec.fontchanger_1.0.0_iphoneos-arm64.deb
-Size: 78882
-MD5sum: a96d1d6316b7c506564afdc4b056b4ff
-SHA1: 6786e75cbad1358bd46e2c84bfb9d4476d20c9b8
-SHA256: a11aa37add7e3cb3e63bc3db989d9d6775697b701391682fd3e2d33d2d85fa39
+Size: 77106
+MD5sum: c784ae304c6a0ef354959b3f3f13c5db
+SHA1: fd284829489ac6a1956fb1b75a946df076199542
+SHA256: 285e23720e04b2fb5c8ce6374cef810e040cd5dd1a2c6c17e2a638e92141d5e2
 Section: Tweaks
 Description: System-wide custom font replacement for IOS.
 Author: DedSec
@@ -37,12 +37,12 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: DedSec
 Installed-Size: 524
-Depends: mobilesubstrate, preferenceloader
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Filename: debs/com.dedsec.fontchanger_1.0.0_iphoneos-arm64e.deb
-Size: 77002
-MD5sum: ba5859c8ed2a0c89b5ec6a7b3a3d0adc
-SHA1: ff30d48cc5002541f954b2c6bb083df628f409b8
-SHA256: 7a245aaa399f8fdb2d53797b661cfb9323b62a199d512c1945103ee22d73660b
+Size: 77010
+MD5sum: bbbb93b88e5817e126e227f4b6df54b4
+SHA1: 166079b84101854b5cb836871639cc15bb489637
+SHA256: 93b85f31a3c470af1888703a952e935a267263af2229ed22124c01e6e1b8ab67
 Section: Tweaks
 Description: System-wide custom font replacement for IOS.
 Author: DedSec
