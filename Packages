@@ -1,3 +1,54 @@
+Package: com.0xmanda.smartsiri
+Version: 0.3.0
+Architecture: iphoneos-arm64e
+Maintainer: 0xmanda
+Installed-Size: 748
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Filename: debs/SmartSiri_roothide.deb
+Size: 176720
+MD5sum: d44b3ca02da8a74d5e2ceb5d4c890d60
+SHA1: b4c59240ca806606110d46c8efcd50dcc3265e2f
+SHA256: 4bbd8f93ea8f1b5b39f070c3712992955a7cc5e21751fada889a7e0e6b5c6819
+Section: Tweaks
+Description: Siri answers from Gemini or an OpenAI-compatible API.
+Author: 0xmanda
+Icon: https://0xmanda.github.io/icons/SmartSiri.png
+Name: SmartSiri
+
+Package: com.0xmanda.smartsiri
+Version: 0.3.0
+Architecture: iphoneos-arm
+Maintainer: 0xmanda
+Installed-Size: 748
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Filename: debs/SmartSiri_rootful.deb
+Size: 176462
+MD5sum: 84071c6c32c3c43816755a13f50488f1
+SHA1: eef059af086140903f18d15e9eb003748fd8d800
+SHA256: 63c54ff9745230d83c4865b12e297309245a0959aa60c6ee16be40f2c041c058
+Section: Tweaks
+Description: Siri answers from Gemini or an OpenAI-compatible API.
+Author: 0xmanda
+Icon: https://0xmanda.github.io/icons/SmartSiri.png
+Name: SmartSiri
+
+Package: com.0xmanda.smartsiri
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Maintainer: 0xmanda
+Installed-Size: 748
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Filename: debs/SmartSiri_rootless.deb
+Size: 176864
+MD5sum: 85775fce4528abf093f219a7e3121698
+SHA1: b12598b626e0ccee32bbfb695ad53be1edba3ac4
+SHA256: 4a56aa446cb1a38ade4ca19e7592757b2cf03ebaaadd0bfd020acc152c4e48c7
+Section: Tweaks
+Description: Siri answers from Gemini or an OpenAI-compatible API.
+Author: 0xmanda
+Icon: https://0xmanda.github.io/icons/SmartSiri.png
+Name: SmartSiri
+
 Package: com.dedsec.fontchanger
 Version: 1.0.0
 Architecture: iphoneos-arm
