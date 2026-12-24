@@ -1,4 +1,4 @@
-{"class":"DepictionTabView","minVersion":"0.1","tintColor":"#5b7cfa",
+{"class":"DepictionTabView","minVersion":"0.1","tintColor":"#5b7cfa","headerImage":"https://0xmanda.github.io/screenshots/banner_SmartSiri.jpg",
 "tabs":[{"class":"DepictionStackView","tabname":"Details","views":[
 {"class": "DepictionMarkdownView", "markdown": "**Smarter Siri answers, powered by Gemini or any OpenAI-compatible API.**"},
 {"class": "DepictionScreenshotsView", "itemCornerRadius": 16, "itemSize": "{160, 346}", "screenshots": [{"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri1.jpg", "accessibilityText": "Preview 1"}, {"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri2.jpg", "accessibilityText": "Preview 2"}, {"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri3.jpg", "accessibilityText": "Preview 3"}]},
