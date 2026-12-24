@@ -1,0 +1,22 @@
+{"class":"DepictionTabView","minVersion":"0.1","tintColor":"#5b7cfa",
+"tabs":[{"class":"DepictionStackView","tabname":"Details","views":[
+{"class": "DepictionMarkdownView", "markdown": "**Smarter Siri answers, powered by Gemini or any OpenAI-compatible API.**"},
+{"class": "DepictionScreenshotsView", "itemCornerRadius": 16, "itemSize": "{160, 346}", "screenshots": [{"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri1.jpg", "accessibilityText": "Preview 1"}, {"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri2.jpg", "accessibilityText": "Preview 2"}, {"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri3.jpg", "accessibilityText": "Preview 3"}]},
+{"class": "DepictionSubheaderView", "title": "Features", "useBoldText": true},
+{"class": "DepictionMarkdownView", "markdown": "- Choose Gemini or an OpenAI-compatible provider, with your own API key, model and base URL.\n- Fast Mode gives short answers and sends backup requests when slow. It uses more API quota.\n- Answer all questions, or only sentences that start with a prefix word.\n- Conversation memory for follow-up questions.\n- Custom instructions to change the assistant’s name and style."},
+{"class": "DepictionSubheaderView", "title": "Setup", "useBoldText": true},
+{"class": "DepictionMarkdownView", "markdown": "- Install SmartSiri and respring.\n- Open Settings, then SmartSiri.\n- Pick a provider, enter your API key and model, then ask Siri."},
+{"class": "DepictionSubheaderView", "title": "Requirements", "useBoldText": true},
+{"class": "DepictionMarkdownView", "markdown": "iOS 14.0 or later, a jailbreak (rootful, rootless or RootHide), PreferenceLoader, CCSupport, libSandy, an internet connection and your own API key."},
+{"class": "DepictionSubheaderView", "title": "Privacy", "useBoldText": true},
+{"class": "DepictionMarkdownView", "markdown": "Your questions are sent to the AI provider you choose. Their terms, limits and fees apply."},
+{"class": "DepictionSubheaderView", "title": "Still in development", "useBoldText": true},
+{"class": "DepictionMarkdownView", "markdown": "We’re sorry: SmartSiri is still under active development, so you may run into bugs, slow replies or wrong answers. Thank you for your patience and feedback."},
+{"class": "DepictionSubheaderView", "title": "Changelog", "useBoldText": true},
+{"class": "DepictionMarkdownView", "markdown": "**0.3.0**: First release on the 0xmanda repo."},
+{"class": "DepictionSubheaderView", "title": "Feedback", "useBoldText": true},
+{"class": "DepictionTableButtonView", "title": "Report a bug", "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=bug_report.yml"},
+{"class": "DepictionTableButtonView", "title": "Suggest a feature", "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=feature_request.yml"},
+{"class": "DepictionTableButtonView", "title": "Rate SmartSiri", "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=rating.yml"},
+{"class": "DepictionTableButtonView", "title": "Browse existing reports", "action": "https://github.com/0xmanda/0xmanda.github.io/issues"}
+]}]}

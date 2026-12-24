@@ -1,0 +1,8 @@
+name: Feature suggestion
+description: Suggest an idea or improvement
+title: "[Suggestion] "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: {label: Your suggestion}
+    validations: {required: true}

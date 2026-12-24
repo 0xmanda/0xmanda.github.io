@@ -1,0 +1,11 @@
+name: Rating and review
+description: Tell us what you think
+title: "[Rating] "
+body:
+  - type: dropdown
+    attributes:
+      label: Rating
+      options: ["★★★★★", "★★★★☆", "★★★☆☆", "★★☆☆☆", "★☆☆☆☆"]
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Review}

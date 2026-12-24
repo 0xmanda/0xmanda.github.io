@@ -1,4 +1,6 @@
 Package: com.0xmanda.smartsiri
+Depiction: https://0xmanda.github.io/depictions/smartsiri.html
+SileoDepiction: https://0xmanda.github.io/depictions/smartsiri.json
 Version: 0.3.0
 Architecture: iphoneos-arm64e
 Maintainer: 0xmanda
@@ -16,6 +18,8 @@ Icon: https://0xmanda.github.io/icons/SmartSiri.png
 Name: SmartSiri
 
 Package: com.0xmanda.smartsiri
+Depiction: https://0xmanda.github.io/depictions/smartsiri.html
+SileoDepiction: https://0xmanda.github.io/depictions/smartsiri.json
 Version: 0.3.0
 Architecture: iphoneos-arm
 Maintainer: 0xmanda
@@ -33,6 +37,8 @@ Icon: https://0xmanda.github.io/icons/SmartSiri.png
 Name: SmartSiri
 
 Package: com.0xmanda.smartsiri
+Depiction: https://0xmanda.github.io/depictions/smartsiri.html
+SileoDepiction: https://0xmanda.github.io/depictions/smartsiri.json
 Version: 0.3.0
 Architecture: iphoneos-arm64
 Maintainer: 0xmanda

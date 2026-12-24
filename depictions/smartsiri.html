@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartSiri</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c22;--dim:#666873;--line:#dddde6;--link:#3b5bdb}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f7;--dim:#9a9ba6;--line:#2c2c34;--link:#9db8ff}}
+body{margin:0;padding:20px;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,sans-serif}
+main{max-width:640px;margin:auto}
+h1{margin:0;font-size:32px}
+h2{font-size:20px;margin:28px 0 8px;border-top:1px solid var(--line);padding-top:20px}
+p.sub,small{color:var(--dim)}
+.shots{display:flex;gap:12px;overflow-x:auto}
+.shots img{width:62%;max-width:240px;border-radius:22px;border:1px solid var(--line)}
+a{color:var(--link)}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>SmartSiri</h1>
+<p class="sub">Smarter Siri answers, powered by Gemini or any OpenAI-compatible API.</p>
+<div class="shots">
+<img src="../screenshots/Preview_SmartSiri1.jpg" alt="SmartSiri settings">
+<img src="../screenshots/Preview_SmartSiri2.jpg" alt="Siri answering a question">
+<img src="../screenshots/Preview_SmartSiri3.jpg" alt="Siri replying as a custom assistant named Jarvis">
+</div>
+
+<h2>Features</h2>
+<ul>
+<li>Choose Gemini or an OpenAI-compatible provider, with your own API key, model and base URL.</li>
+<li>Fast Mode gives short answers and sends backup requests when slow. It uses more API quota.</li>
+<li>Answer all questions, or only sentences that start with a prefix word.</li>
+<li>Conversation memory for follow-up questions.</li>
+<li>Custom instructions to change the assistant’s name and style.</li>
+</ul>
+
+<h2>Setup</h2>
+<ol>
+<li>Install SmartSiri and respring.</li>
+<li>Open Settings, then SmartSiri.</li>
+<li>Pick a provider, enter your API key and model, then ask Siri.</li>
+</ol>
+
+<h2>Requirements</h2>
+<p>iOS 14.0 or later, a jailbreak (rootful, rootless or RootHide), PreferenceLoader, CCSupport, libSandy, an internet connection and your own API key.</p>
+
+<h2>Privacy</h2>
+<p>Your questions are sent to the AI provider you choose. Their terms, limits and fees apply.</p>
+
+<h2>Still in development</h2>
+<p>We’re sorry: SmartSiri is still under active development, so you may run into bugs, slow replies or wrong answers. Thank you for your patience and feedback.</p>
+
+<h2>Feedback</h2>
+<ul>
+<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=bug_report.yml">Report a bug</a></li>
+<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=feature_request.yml">Suggest a feature</a></li>
+<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=rating.yml">Rate SmartSiri</a></li>
+<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues">Browse existing reports</a></li>
+</ul>
+
+<h2>Changelog</h2>
+<p><b>0.3.0</b>: First release on the 0xmanda repo.</p>
+<small>Developed by 0xmanda. Not affiliated with Apple, Google or OpenAI.</small>
+</main>
+</body>
+</html>

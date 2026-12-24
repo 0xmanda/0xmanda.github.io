@@ -1,0 +1,14 @@
+name: Bug report
+description: Report a problem with a tweak
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    attributes: {label: "What happened?", description: Include steps to reproduce. Never paste your API key.}
+    validations: {required: true}
+  - type: input
+    attributes: {label: "Device, iOS version and jailbreak"}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Tweak name and version}
+    validations: {required: true}
