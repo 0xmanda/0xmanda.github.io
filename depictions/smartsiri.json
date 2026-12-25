@@ -1,22 +1,173 @@
-{"class":"DepictionTabView","minVersion":"0.1","tintColor":"#5b7cfa","headerImage":"https://0xmanda.github.io/screenshots/banner_SmartSiri.jpg",
-"tabs":[{"class":"DepictionStackView","tabname":"Details","views":[
-{"class": "DepictionMarkdownView", "markdown": "**Smarter Siri answers, powered by Gemini or any OpenAI-compatible API.**"},
-{"class": "DepictionScreenshotsView", "itemCornerRadius": 16, "itemSize": "{160, 346}", "screenshots": [{"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri1.jpg", "accessibilityText": "Preview 1"}, {"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri2.jpg", "accessibilityText": "Preview 2"}, {"url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri3.jpg", "accessibilityText": "Preview 3"}]},
-{"class": "DepictionSubheaderView", "title": "Features", "useBoldText": true},
-{"class": "DepictionMarkdownView", "markdown": "- Choose Gemini or an OpenAI-compatible provider, with your own API key, model and base URL.\n- Fast Mode gives short answers and sends backup requests when slow. It uses more API quota.\n- Answer all questions, or only sentences that start with a prefix word.\n- Conversation memory for follow-up questions.\n- Custom instructions to change the assistant’s name and style."},
-{"class": "DepictionSubheaderView", "title": "Setup", "useBoldText": true},
-{"class": "DepictionMarkdownView", "markdown": "- Install SmartSiri and respring.\n- Open Settings, then SmartSiri.\n- Pick a provider, enter your API key and model, then ask Siri."},
-{"class": "DepictionSubheaderView", "title": "Requirements", "useBoldText": true},
-{"class": "DepictionMarkdownView", "markdown": "iOS 14.0 or later, a jailbreak (rootful, rootless or RootHide), PreferenceLoader, CCSupport, libSandy, an internet connection and your own API key."},
-{"class": "DepictionSubheaderView", "title": "Privacy", "useBoldText": true},
-{"class": "DepictionMarkdownView", "markdown": "Your questions are sent to the AI provider you choose. Their terms, limits and fees apply."},
-{"class": "DepictionSubheaderView", "title": "Still in development", "useBoldText": true},
-{"class": "DepictionMarkdownView", "markdown": "We’re sorry: SmartSiri is still under active development, so you may run into bugs, slow replies or wrong answers. Thank you for your patience and feedback."},
-{"class": "DepictionSubheaderView", "title": "Changelog", "useBoldText": true},
-{"class": "DepictionMarkdownView", "markdown": "**0.3.0**: First release on the 0xmanda repo."},
-{"class": "DepictionSubheaderView", "title": "Feedback", "useBoldText": true},
-{"class": "DepictionTableButtonView", "title": "Report a bug", "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=bug_report.yml"},
-{"class": "DepictionTableButtonView", "title": "Suggest a feature", "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=feature_request.yml"},
-{"class": "DepictionTableButtonView", "title": "Rate SmartSiri", "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=rating.yml"},
-{"class": "DepictionTableButtonView", "title": "Browse existing reports", "action": "https://github.com/0xmanda/0xmanda.github.io/issues"}
-]}]}
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tintColor": "#5b7cfa",
+  "headerImage": "https://0xmanda.github.io/screenshots/banner_SmartSiri.jpg",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Smarter Siri answers, powered by Gemini or any OpenAI-compatible API.**"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri1.jpg",
+              "accessibilityText": "Preview 1"
+            },
+            {
+              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri2.jpg",
+              "accessibilityText": "Preview 2"
+            },
+            {
+              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri3.jpg",
+              "accessibilityText": "Preview 3"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Features",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Choose Gemini or an OpenAI-compatible provider, with your own API key, model and base URL.\n- Fast Mode gives short answers and sends backup requests when slow. It uses more API quota.\n- Answer all questions, or only sentences that start with a prefix word.\n- Conversation memory for follow-up questions.\n- Custom instructions to change the assistant’s name and style."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Setup",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Install SmartSiri and respring.\n- Open Settings, then SmartSiri.\n- Pick a provider, enter your API key and model, then ask Siri."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Requirements",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 14.0 or later, a jailbreak (rootful, rootless or RootHide), PreferenceLoader, CCSupport, libSandy, an internet connection and your own API key."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Privacy",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Your questions are sent to the AI provider you choose. Their terms, limits and fees apply."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Still in development",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "We’re sorry: SmartSiri is still under active development, so you may run into bugs, slow replies or wrong answers. Thank you for your patience and feedback."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Feedback",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report a bug",
+          "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=bug_report.yml"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Suggest a feature",
+          "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=feature_request.yml"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Rate SmartSiri",
+          "action": "https://github.com/0xmanda/0xmanda.github.io/issues/new?template=rating.yml"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Browse existing reports",
+          "action": "https://github.com/0xmanda/0xmanda.github.io/issues"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Release notes are based on the project's development history. Some later features were recorded as built but not yet verified on-device."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.6.0t — Ask AI Chat History**\n- Added **History** and **New Chat** controls to Ask AI.\n- Reopen or delete individual conversations, or clear all saved chats with a two-step confirmation.\n- Stores up to 50 conversations and 100 messages per conversation locally on the device.\n- Chat history is hidden while the device is locked.\n- A reply that is still in progress is not saved if the chat is closed before it finishes."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.5.0t — Web Search and Speech Improvements**\n- Made AI replies more direct and removed unnecessary self-introductions.\n- Refined Speech output and cleaned spoken text from URLs and source markers.\n- Added web-search fallbacks using DuckDuckGo, Bing RSS and Wikipedia when supported Google search is unavailable.\n- Added tappable source links; long-press a link to copy it. The Copy action also includes links."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.4.0t — Siri Voice and Device Actions**\n- Added a Speech control with a Stop option and support for the device's configured Siri voice when available.\n- Added a restricted set of device actions: open apps, control the flashlight, volume and brightness, control media playback, lock the device and return to the Home Screen.\n- Actions requested from the Lock Screen require normal Face ID, Touch ID or passcode authentication. Sensitive file, package-management and terminal actions are not provided."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.3.0t — Ask AI Chat**\n- Added a JARVIS chat experience with Copy, Translate, Speech and Reply actions for responses.\n- Added source labels for Google Search, Wikipedia or the model's general knowledge.\n- Added recent conversation context, including date and time, to follow-up questions.\n- Prevented the display from automatically locking while SmartSiri is in use."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.2.x — Ask AI and Interface Refinements**\n- Added a manual Ask AI chat with keyboard input.\n- Refined text selection, chat layout, keyboard handling and the Ask AI button's movement to the Dock.\n- Added local diagnostic logging and limited background monitoring to periods when the overlay is active."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.10.x — Image Generation**\n- Added image-generation prompts through supported voice commands.\n- Tries Gemini image generation first, with a Pollinations fallback when the Gemini request is unavailable or rejected.\n- Added an animated gradient background while the SmartSiri overlay is open."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.9.x — Circle to Search, Selection and Performance**\n- Improved landscape handling, home-bar gestures, screen capture and overlay cleanup.\n- Added **Pause in Games** to disable the home-bar gesture while a game is active; voice commands remain available.\n- Refined glass styling, touch animations and haptic feedback.\n- Added iOS-native text selection, an expanded language picker and translation controls.\n- Improved Ask AI with web-search context and made Google, Copy and Translate act on the currently selected text."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.8.0 — Glass Interface**\n- Added a clear-glass style for Circle to Search buttons and context menus.\n- Added button bounce and a flowing menu-opening animation."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.7.0 — Circle to Search Animations**\n- Reworked the Circle to Search presentation with animated selection, glowing strokes, a floating action menu and a draggable result panel."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.6.0 — Voice and Gesture Improvements**\n- Added long-press support for the home pill to open Circle to Search.\n- Made Ask AI and Translate use the device's system language.\n- Improved the text and image context sent with Ask AI requests."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.5.x — Voice Triggers and Screen Tools**\n- Added voice commands to open Circle to Search and ask questions about the current screen.\n- Added Write with Siri prompts that produce drafts and copy them to the clipboard.\n- Kept Translate and Ask AI inside the SmartSiri panel, with Google Search opening the browser."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.4.0 — SmartSiri and Circle to Search**\n- Renamed the project to SmartSiri and integrated Circle to Search into the tweak.\n- Added Copy, Copy All, Google, Translate and Ask AI actions to the search panel."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.3.0 — Faster AI Responses**\n- Reused the network session and warmed up the connection when Siri loads.\n- Added Fast Mode with parallel backup requests and shorter answers to improve response speed. Fast Mode can use more API quota."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.2.x — AI Answers and Preferences**\n- Added Gemini and OpenAI-compatible API support with configurable provider, API key, model and base URL.\n- Added all-requests and prefix-only modes, conversation memory and custom instructions.\n- Added a Preferences bundle, API connection test and Control Center toggle."
+        }
+      ]
+    }
+  ]
+}
