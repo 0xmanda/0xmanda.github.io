@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="yellow">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brahmanda Wijnaya (0xManda) — Cyberpunk Portfolio &amp; iOS Tweak Repo</title>
+  <meta name="description" content="Futuristic Cyberpunk portfolio of Brahmanda Wijnaya (0xManda) — Web & App Developer, iOS Tweak Engineer (Objective-C, Theos, Logos), Rust Explorer, and Live Sileo/Zebra APT Repository." />
+  <meta name="theme-color" content="#07080C" />
+  <link rel="icon" href="../CydiaIcon.png" type="image/png" />
+
+  <!-- Futuristic Cyberpunk Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./assets/css/cyberpunk.css" />
+</head>
+<body>
+  <!-- Living Night City Rain, Holographic Embers & Matrix Cascade -->
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+  <div class="crt-scanlines" aria-hidden="true"></div>
+  <div id="kiroshi-reticle" class="kiroshi-reticle" aria-hidden="true"></div>
+
+  <!-- Kiroshi Optics Boot Sequence -->
+  <div id="boot-overlay" class="boot-overlay" role="dialog" aria-label="Cyberdeck Boot Sequence">
+    <div class="boot-box">
+      <div class="boot-header">
+        <span>KIROSHI OPTICS // MK.IV</span>
+        <button id="boot-skip-btn" type="button" class="boot-skip" data-i18n="boot_skip">SKIP BOOT [ESC]</button>
+      </div>
+      <h2 class="boot-brand">0xMANDA // OS 2077</h2>
+      <div class="boot-bar" aria-hidden="true">
+        <div id="boot-bar-fill" class="boot-bar-fill"></div>
+      </div>
+      <div id="boot-log" class="boot-log" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Sticky Cyberpunk HUD Header -->
+  <header class="hud-header">
+    <div class="hud-inner">
+      <a href="#overview" class="hud-logo" aria-label="0xManda Home">
+        <span class="hud-logo-mark">0x</span>
+        <span>
+          0xMANDA
+          <small>SECTOR 2077</small>
+        </span>
+      </a>
+
+      <nav id="hud-nav" class="hud-nav" aria-label="Primary Navigation">
+        <a href="#overview" class="hud-nav-link is-active" data-i18n="nav_overview">OVERVIEW</a>
+        <a href="#dossier" class="hud-nav-link" data-i18n="nav_dossier">DOSSIER</a>
+        <a href="#cyberware" class="hud-nav-link" data-i18n="nav_cyberware">CYBERWARE</a>
+        <a href="#gigs" class="hud-nav-link" data-i18n="nav_gigs">GIGS</a>
+        <a href="#repo" class="hud-nav-link" data-i18n="nav_repo">APT REPO</a>
+        <a href="#terminal" class="hud-nav-link" data-i18n="nav_terminal">TERMINAL</a>
+        <a href="#comms" class="hud-nav-link" data-i18n="nav_comms">HOLOCALL</a>
+        <div class="mobile-drawer-tools">
+          <button id="mobile-theme-btn" type="button" class="hud-pill-btn">OPTICS: 2077</button>
+          <button id="mobile-overdrive-btn" type="button" class="hud-pill-btn">OVERDRIVE</button>
+        </div>
+      </nav>
+
+      <div class="hud-controls">
+        <div class="hud-telemetry" aria-hidden="true">
+          <span id="hud-clock">00:00:00 NC</span>
+          <span class="sep">|</span>
+          <span id="hud-fps">60 FPS</span>
+        </div>
+
+        <button id="hud-sfx-btn" type="button" class="hud-pill-btn" aria-pressed="false" title="Toggle Cyberpunk WebAudio SFX">
+          <span class="sfx-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="sfx-label">SFX OFF</span>
+        </button>
+
+        <button id="hud-theme-btn" type="button" class="hud-pill-btn" title="Switch Kiroshi HUD Optics Color">
+          OPTICS: 2077
+        </button>
+
+        <button id="hud-overdrive-btn" type="button" class="hud-pill-btn" title="Toggle Night City Overdrive Mode">
+          OVERDRIVE
+        </button>
+
+        <button id="hud-wallpaper-btn" type="button" class="hud-pill-btn" title="Preview Live Wallpaper Clean View [W]">
+          LIVE BG
+        </button>
+
+        <button id="hud-lang-btn" type="button" class="hud-pill-btn" title="Switch EN / ID Language">
+          EN / ID
+        </button>
+
+        <button id="nav-burger" type="button" class="nav-burger" aria-expanded="false" aria-controls="hud-nav">
+          MENU
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         HERO SECTION — NIGHT CITY BACKDROP + 3D NETRUNNER CHARACTER CARD
+         ================================================================ -->
+    <section id="overview" class="hero">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <div class="hero-bg-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-status-pill">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span data-i18n="hero_badge">NEURAL LINK ONLINE // OPEN FOR GIGS &amp; COLLABS</span>
+          </div>
+
+          <p class="hero-overline" data-i18n="hero_overline">NETRUNNER ID // 0xMANDA // SECTOR 2077</p>
+
+          <h1 class="cyber-glitch" data-text="BRAHMANDA WIJNAYA">
+            BRAHMANDA
+            <span class="accent-line">WIJNAYA</span>
+          </h1>
+
+          <div class="hero-role-bar" aria-live="polite">
+            <span class="prompt">&gt;_</span>
+            <span id="hero-role-scramble">WEB &amp; APP DEVELOPER</span>
+            <span class="cursor-blink" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Web &amp; App Developer forging futuristic interfaces, engineering system-level iOS jailbreak tweaks with Objective-C, Theos &amp; Logos, and compiling into the Rust frontier.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#gigs" class="cyber-btn cyber-btn-primary">
+              <span data-i18n="hero_cta_gigs">EXPLORE GIGS</span>
+            </a>
+            <a href="#repo" class="cyber-btn cyber-btn-cyan">
+              <span data-i18n="hero_cta_repo">SILEO / ZEBRA REPO</span>
+            </a>
+            <a href="#terminal" class="cyber-btn cyber-btn-ghost">
+              <span data-i18n="hero_cta_terminal">JACK IN TERMINAL</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-cell">
+              <span class="stat-val">02+</span>
+              <span class="stat-lbl" data-i18n="hero_stat_1_label">SHIPPED TWEAKS</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-val">3×</span>
+              <span class="stat-lbl" data-i18n="hero_stat_2_label">ARCH TARGETS</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-val">20+</span>
+              <span class="stat-lbl" data-i18n="hero_stat_3_label">CORE STACKS</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-val">99.9%</span>
+              <span class="stat-lbl" data-i18n="hero_stat_4_label">UPTIME SYNC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Holographic Character-Select Card -->
+        <aside class="netrunner-card holo-tilt" aria-label="Netrunner Character Profile">
+          <div class="nc-top">
+            <span data-i18n="card_class">CLASS // FULL-STACK NETRUNNER</span>
+            <span class="nc-badge-online" data-i18n="card_status">LINK ACTIVE</span>
+          </div>
+
+          <div class="nc-portrait-frame">
+            <img src="./assets/img/avatar-netrunner.jpg" alt="Brahmanda Wijnaya Cyberpunk Netrunner Portrait" />
+            <div class="kiroshi-scan-beam" aria-hidden="true"></div>
+            <div class="nc-hud-corners" aria-hidden="true"></div>
+          </div>
+
+          <div class="nc-id-strip">
+            <strong>BRAHMANDA W.</strong>
+            <span data-i18n="card_alias">ALIAS: 0xMANDA</span>
+          </div>
+
+          <div class="nc-attrs">
+            <div>
+              <div class="nc-attr-row">
+                <span data-i18n="card_attr_web">WEB &amp; APP ARCHITECTURE</span>
+                <b>LVL 94</b>
+              </div>
+              <div class="nc-bar"><span style="width: 94%"></span></div>
+            </div>
+
+            <div>
+              <div class="nc-attr-row">
+                <span data-i18n="card_attr_ios">iOS TWEAKS // THEOS &amp; LOGOS</span>
+                <b>LVL 92</b>
+              </div>
+              <div class="nc-bar"><span style="width: 92%"></span></div>
+            </div>
+
+            <div>
+              <div class="nc-attr-row">
+                <span data-i18n="card_attr_mobile">MOBILE // FLUTTER &amp; SWIFT</span>
+                <b>LVL 88</b>
+              </div>
+              <div class="nc-bar"><span style="width: 88%"></span></div>
+            </div>
+
+            <div>
+              <div class="nc-attr-row">
+                <span data-i18n="card_attr_rust">RUST CORE // UPLOADING</span>
+                <b>58%</b>
+              </div>
+              <div class="nc-bar is-uploading"><span style="width: 58%"></span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         01 // NETRUNNER DOSSIER & INTERACTIVE CYBERDECK CORE
+         ================================================================ -->
+    <section id="dossier" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="dossier_tag">01 // NETRUNNER DOSSIER</span>
+          <h2 class="section-title" data-i18n="dossier_title">INSIDE THE CYBERDECK</h2>
+          <p class="section-lead" data-i18n="dossier_lead">
+            Bridging polished front-end craft with deep low-level iOS system hooking.
+          </p>
+        </div>
+
+        <div class="dossier-grid">
+          <div class="reveal">
+            <div class="rig-stage">
+              <img src="./assets/img/project-cybercore.jpg" alt="0xManda Holographic Cyberdeck Neural Core" loading="lazy" />
+              <div id="rig-hotspots" class="rig-hotspots"></div>
+              <div id="rig-readout" class="rig-readout" aria-live="polite"></div>
+            </div>
+            <p class="rig-hint" data-i18n="dossier_hotspot_hint">
+              HOVER OR TAP TACTICAL MARKERS ON THE RIG TO INSPECT HARDWARE SPECS
+            </p>
+          </div>
+
+          <div class="dossier-copy reveal">
+            <p data-i18n="dossier_p1">
+              I am Brahmanda Wijnaya (0xManda) — a developer obsessed with turning ambitious ideas into fast, resilient software across web, mobile, and jailbroken iOS ecosystems.
+            </p>
+            <p data-i18n="dossier_p2">
+              From building responsive React, Vue, Laravel, and Flutter applications to hooking directly into iOS SpringBoard &amp; Siri daemons using Objective-C, Theos, and Logos, I thrive where clean UI meets bare-metal system control. Currently expanding my cyberware with Rust.
+            </p>
+
+            <!-- Authentic Theos / Logos Code Shard -->
+            <div class="code-shard">
+              <div class="code-shard-head">
+                <span data-i18n="dossier_code_title">SHARD // SPRINGBOARD_HOOK.XM</span>
+                <button id="copy-shard-btn" type="button" class="hud-pill-btn" data-i18n="dossier_copy_code">
+                  COPY SHARD
+                </button>
+              </div>
+              <pre id="logos-code-block"><span class="code-kw">%hook</span> <span class="code-cls">SpringBoard</span>
+
+- (<span class="code-kw">void</span>)<span class="code-fn">applicationDidFinishLaunching:</span>(<span class="code-kw">id</span>)application {
+    <span class="code-kw">%orig</span>;
+    <span class="code-fn">NSLog</span>(<span class="code-str">@"[0xManda] Neural link active — Theos + Logos online!"</span>);
+}
+
+<span class="code-kw">%end</span></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         02 // CYBERWARE LOADOUT (FILTERABLE TECH STACK)
+         ================================================================ -->
+    <section id="cyberware" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="cyber_tag">02 // CYBERWARE LOADOUT</span>
+          <h2 class="section-title" data-i18n="cyber_title">INSTALLED TECH STACK</h2>
+          <p class="section-lead" data-i18n="cyber_lead">
+            Filter active neural implants, frameworks, low-level toolchains, and operating rigs.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter Tech Stack">
+          <button type="button" class="filter-btn is-active" data-cyber-filter="all" data-i18n="filter_all">ALL MODULES</button>
+          <button type="button" class="filter-btn" data-cyber-filter="web" data-i18n="filter_web">WEB CORE</button>
+          <button type="button" class="filter-btn" data-cyber-filter="mobile" data-i18n="filter_mobile">MOBILE APPS</button>
+          <button type="button" class="filter-btn" data-cyber-filter="ios" data-i18n="filter_ios">iOS DAEMONS</button>
+          <button type="button" class="filter-btn" data-cyber-filter="lang" data-i18n="filter_lang">LANGUAGES</button>
+          <button type="button" class="filter-btn" data-cyber-filter="os" data-i18n="filter_os">RIGS &amp; TOOLS</button>
+        </div>
+
+        <div id="cyberware-grid" class="cyberware-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03 // COMPLETED GIGS & ACTIVE DEPLOYMENTS
+         ================================================================ -->
+    <section id="gigs" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="gigs_tag">03 // COMPLETED GIGS &amp; CONTRACTS</span>
+          <h2 class="section-title" data-i18n="gigs_title">FEATURED DEPLOYMENTS</h2>
+          <p class="section-lead" data-i18n="gigs_lead">
+            Live tweaks, open-source engineering, and automated Night City pipelines built by 0xManda.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter Gigs">
+          <button type="button" class="filter-btn is-active" data-gig-filter="all" data-i18n="gigs_filter_all">ALL GIGS</button>
+          <button type="button" class="filter-btn" data-gig-filter="ios" data-i18n="gigs_filter_ios">iOS TWEAKS</button>
+          <button type="button" class="filter-btn" data-gig-filter="infra" data-i18n="gigs_filter_infra">APT &amp; AUTOMATION</button>
+        </div>
+
+        <div id="gigs-grid" class="gigs-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04 // LIVE SILEO / ZEBRA APT REPOSITORY HUB
+         ================================================================ -->
+    <section id="repo" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="repo_tag">04 // LIVE JAILBREAK PACKAGE SOURCE</span>
+          <h2 class="section-title" data-i18n="repo_title">0xMANDA APT REPOSITORY</h2>
+          <p class="section-lead" data-i18n="repo_lead">
+            This domain doubles as a live Sileo, Zebra &amp; Cydia repository serving Rootful, Rootless, and RootHide iOS tweaks.
+          </p>
+        </div>
+
+        <div class="cyber-panel repo-hub reveal">
+          <div>
+            <span class="cyber-tag">SUITE: STABLE // CODENAME: IOS</span>
+
+            <div class="repo-url-bar">
+              <span>https://0xmanda.github.io</span>
+              <button id="copy-repo-btn" type="button" class="hud-pill-btn" data-i18n="repo_copy_url">
+                COPY REPO URL
+              </button>
+            </div>
+
+            <div class="repo-btn-row">
+              <a href="sileo://source/https://0xmanda.github.io" class="cyber-btn cyber-btn-primary cyber-btn-sm">
+                <span data-i18n="repo_add_sileo">ADD TO SILEO</span>
+              </a>
+              <a href="zbra://sources/add/https://0xmanda.github.io" class="cyber-btn cyber-btn-cyan cyber-btn-sm">
+                <span data-i18n="repo_add_zebra">ADD TO ZEBRA</span>
+              </a>
+              <a href="cydia://url/https://cydia.saurik.com/api/share#?source=https://0xmanda.github.io" class="cyber-btn cyber-btn-crimson cyber-btn-sm">
+                <span data-i18n="repo_add_cydia">ADD TO CYDIA</span>
+              </a>
+            </div>
+
+            <p class="repo-arch-note" data-i18n="repo_arch_note">
+              ARCHITECTURES: iphoneos-arm (Rootful) • iphoneos-arm64 (Rootless) • iphoneos-arm64e (RootHide)
+            </p>
+          </div>
+
+          <div class="repo-pkg-list">
+            <div class="repo-pkg-item">
+              <img src="../icons/SmartSiri.png" alt="SmartSiri Icon" />
+              <div class="repo-pkg-meta">
+                <h4>SmartSiri <small style="color:var(--cyan);font-family:var(--font-mono)">v0.3.0</small></h4>
+                <p>Siri answers from Gemini or any OpenAI-compatible API.</p>
+                <div class="repo-pkg-chips">
+                  <span>com.0xmanda.smartsiri</span>
+                  <span>iOS 14+</span>
+                  <span>ARM / ARM64 / ARM64E</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="repo-pkg-item">
+              <img src="../icons/FontChanger.png" alt="FontChanger Icon" />
+              <div class="repo-pkg-meta">
+                <h4>FontChanger <small style="color:var(--cyan);font-family:var(--font-mono)">v1.0.0</small></h4>
+                <p>System-wide custom font replacement for jailbroken iOS.</p>
+                <div class="repo-pkg-chips">
+                  <span>com.dedsec.fontchanger</span>
+                  <span>iOS 14+</span>
+                  <span>ARM / ARM64 / ARM64E</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         05 // INTERACTIVE NETRUNNER TERMINAL & BREACH PROTOCOL MINI-GAME
+         ================================================================ -->
+    <section id="terminal" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="term_tag">05 // INTERACTIVE NETRUNNER CONSOLE</span>
+          <h2 class="section-title" data-i18n="term_title">TERMINAL &amp; BREACH PROTOCOL</h2>
+          <p class="section-lead" data-i18n="term_lead">
+            Run live CLI commands against 0xManda OS or crack the 5×5 Cyberpunk Breach Protocol matrix to unlock Overdrive Mode.
+          </p>
+        </div>
+
+        <div class="console-shell reveal">
+          <div class="console-tabs">
+            <div class="console-tab-group" role="tablist">
+              <button type="button" class="console-tab-btn is-active" data-console-tab="terminal" data-i18n="tab_terminal">
+                NETRUNNER SHELL
+              </button>
+              <button type="button" class="console-tab-btn" data-console-tab="breach" data-i18n="tab_breach">
+                BREACH PROTOCOL [MINI-GAME]
+              </button>
+            </div>
+            <div class="console-lights" aria-hidden="true">
+              <span>DAEMON://ACTIVE</span>
+              <i style="background:var(--crimson)"></i>
+              <i style="background:var(--accent)"></i>
+              <i style="background:var(--cyan)"></i>
+            </div>
+          </div>
+
+          <!-- Panel A: Live Netrunner Shell -->
+          <div class="console-panel is-active" data-console-panel="terminal">
+            <div id="terminal-output" class="terminal-output" aria-live="polite"></div>
+
+            <div class="terminal-input-row">
+              <label for="terminal-input" class="terminal-prompt">0xmanda@nightcity:~$</label>
+              <input
+                id="terminal-input"
+                class="terminal-input"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Type 'help', 'neofetch', 'matrix', 'breach'..."
+              />
+            </div>
+
+            <div class="quick-cmds" aria-label="Quick Terminal Commands">
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="whoami">whoami</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="neofetch">neofetch</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="skills">skills</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="projects">projects</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="tweaks">tweaks</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="matrix">matrix</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="overdrive">overdrive</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="breach">breach</button>
+              <button type="button" class="quick-cmd-chip" data-quick-cmd="clear">clear</button>
+            </div>
+          </div>
+
+          <!-- Panel B: Playable Cyberpunk 2077 5x5 Breach Protocol -->
+          <div class="console-panel" data-console-panel="breach">
+            <div class="breach-layout">
+              <div>
+                <span class="breach-info-label">5×5 ICE CODE MATRIX</span>
+                <div id="breach-matrix" class="breach-matrix"></div>
+              </div>
+
+              <div>
+                <p style="margin-top:0;color:var(--text-muted)" data-i18n="breach_desc">
+                  Select alternating ROW and COLUMN hex codes to match the target daemon sequence before your buffer fills!
+                </p>
+
+                <span class="breach-info-label" data-i18n="breach_target">TARGET DAEMON SEQUENCE</span>
+                <div id="breach-target" class="breach-target"></div>
+
+                <span class="breach-info-label" data-i18n="breach_buffer">BUFFER SLOTS</span>
+                <div id="breach-buffer" class="breach-buffer"></div>
+
+                <div id="breach-status" class="breach-status" aria-live="polite"></div>
+
+                <button id="breach-reset-btn" type="button" class="cyber-btn cyber-btn-cyan cyber-btn-sm">
+                  <span data-i18n="breach_reset">NEW MATRIX</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         06 // ENCRYPTED HOLOCALL (CONTACT)
+         ================================================================ -->
+    <section id="comms" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="comms_tag">06 // ENCRYPTED HOLOCALL</span>
+          <h2 class="section-title" data-i18n="comms_title">ESTABLISH DIRECT LINK</h2>
+          <p class="section-lead" data-i18n="comms_lead">
+            Got a web build, app project, iOS tweak idea, or collaboration gig? Transmit directly to Brahmanda Wijnaya.
+          </p>
+        </div>
+
+        <div class="comms-grid">
+          <div class="comms-cards reveal">
+            <div class="comms-card">
+              <small data-i18n="comms_email_label">DIRECT FREQUENCY // EMAIL</small>
+              <strong>brahmandawijnaya@gmail.com</strong>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <a href="mailto:brahmandawijnaya@gmail.com" class="cyber-btn cyber-btn-primary cyber-btn-sm">SEND EMAIL</a>
+                <button id="copy-email-btn" type="button" class="cyber-btn cyber-btn-ghost cyber-btn-sm">COPY</button>
+              </div>
+            </div>
+
+            <div class="comms-card">
+              <small data-i18n="comms_github_label">NEURAL REPOSITORY // GITHUB</small>
+              <strong>github.com/0xmanda</strong>
+              <a href="https://github.com/0xmanda" target="_blank" rel="noopener" class="cyber-btn cyber-btn-cyan cyber-btn-sm">
+                OPEN GITHUB PROFILE
+              </a>
+            </div>
+
+            <div class="comms-card">
+              <small data-i18n="comms_repo_label">LIVE ENDPOINT // APT + WEB</small>
+              <strong>https://0xmanda.github.io</strong>
+              <a href="../depictions/smartsiri.html" class="cyber-btn cyber-btn-ghost cyber-btn-sm">
+                VIEW SMARTSIRI DEPICTION
+              </a>
+            </div>
+          </div>
+
+          <form id="holocall-form" class="cyber-panel comms-form-panel reveal">
+            <h3 data-i18n="comms_form_title">COMPOSE ENCRYPTED TRANSMISSION</h3>
+
+            <div class="field">
+              <label for="hc-name" data-i18n="comms_name">CALLSIGN / NAME</label>
+              <input id="hc-name" type="text" required data-i18n-ph="comms_name_ph" placeholder="e.g. V / Johnny Silverhand" />
+            </div>
+
+            <div class="field">
+              <label for="hc-subject" data-i18n="comms_subject">GIG / SUBJECT</label>
+              <input id="hc-subject" type="text" required data-i18n-ph="comms_subject_ph" placeholder="Web Project, iOS Tweak, Collaboration..." />
+            </div>
+
+            <div class="field">
+              <label for="hc-message" data-i18n="comms_msg">DATA PAYLOAD / MESSAGE</label>
+              <textarea id="hc-message" rows="4" required data-i18n-ph="comms_msg_ph" placeholder="Describe your mission, timeline, or idea..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="cyber-btn cyber-btn-primary">
+                <span data-i18n="comms_send">TRANSMIT VIA EMAIL</span>
+              </button>
+              <button id="copy-payload-btn" type="button" class="cyber-btn cyber-btn-cyan">
+                <span data-i18n="comms_copy_payload">COPY PAYLOAD</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cyber-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--accent)">BRAHMANDA WIJNAYA // 0xMANDA</strong>
+        <span> — </span>
+        <span data-i18n="footer_tagline">FORGED IN NIGHT CITY // HOSTED ON 0xMANDA.GITHUB.IO</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+        <button id="replay-boot-btn" type="button" class="hud-pill-btn" data-i18n="footer_replay">
+          REPLAY BOOT SEQUENCE
+        </button>
+        <a href="https://github.com/0xmanda" target="_blank" rel="noopener">GITHUB</a>
+        <a href="mailto:brahmandawijnaya@gmail.com">EMAIL</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gig Inspection Modal -->
+  <div id="gig-modal" class="cyber-modal" role="dialog" aria-modal="true" aria-label="Project Details">
+    <div class="cyber-modal-dialog">
+      <button id="gig-modal-close" type="button" class="modal-close">CLOSE [ESC]</button>
+      <div id="gig-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Live Wallpaper Clean-View Exit Button -->
+  <button id="wallpaper-exit-btn" type="button" class="wallpaper-exit-pill">
+    // LIVE WALLPAPER MODE — CLICK OR PRESS [ESC] TO RESTORE HUD
+  </button>
+
+  <!-- Cyberpunk Toast Notification -->
+  <div id="cyber-toast" class="cyber-toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>

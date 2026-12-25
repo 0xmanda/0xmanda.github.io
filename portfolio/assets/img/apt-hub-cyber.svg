@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06080f"/>
+      <stop offset="60%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#141108"/>
+    </linearGradient>
+    <pattern id="hexgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FCEE0A" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg2)"/>
+  <rect width="960" height="540" fill="url(#hexgrid)"/>
+  <!-- Glowing Data Highway Lines -->
+  <g stroke-width="2" fill="none">
+    <path d="M0 390 L240 390 L310 320 L650 320 L720 390 L960 390" stroke="#00F0FF" stroke-opacity="0.45"/>
+    <path d="M0 150 L210 150 L280 220 L680 220 L750 150 L960 150" stroke="#FCEE0A" stroke-opacity="0.4"/>
+    <path d="M180 540 L290 430 L670 430 L780 540" stroke="#FF003C" stroke-opacity="0.45"/>
+  </g>
+  <!-- Center APT Package Core -->
+  <polygon points="330,140 630,140 660,170 660,370 630,400 330,400 300,370 300,170" fill="#0B0F1A" fill-opacity="0.94" stroke="#FCEE0A" stroke-width="2.5"/>
+  <polygon points="344,156 616,156 644,184 644,356 616,384 344,384 316,356 316,184" fill="none" stroke="#00F0FF" stroke-opacity="0.4" stroke-dasharray="10 6"/>
+  <text x="480" y="216" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#00F0FF" letter-spacing="4">APT // SILEO // ZEBRA</text>
+  <text x="480" y="274" text-anchor="middle" font-family="monospace" font-size="44" font-weight="900" fill="#FCEE0A" letter-spacing="3">0xMANDA</text>
+  <text x="480" y="308" text-anchor="middle" font-family="monospace" font-size="16" fill="#E2E8F0" letter-spacing="2">PACKAGES.GZ • RELEASE</text>
+  <!-- Architecture Nodes -->
+  <g font-family="monospace" font-size="13" font-weight="700">
+    <rect x="338" y="330" width="88" height="28" fill="#131c2e" stroke="#00F0FF"/>
+    <text x="382" y="349" text-anchor="middle" fill="#00F0FF">ARM</text>
+    <rect x="436" y="330" width="88" height="28" fill="#1d1b0a" stroke="#FCEE0A"/>
+    <text x="480" y="349" text-anchor="middle" fill="#FCEE0A">ARM64</text>
+    <rect x="534" y="330" width="88" height="28" fill="#230b14" stroke="#FF003C"/>
+    <text x="578" y="349" text-anchor="middle" fill="#FF003C">ARM64E</text>
+  </g>
+</svg>
