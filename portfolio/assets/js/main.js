@@ -48,7 +48,7 @@ const GIGS_DATA = [
     id: 'smartsiri',
     cat: 'ios',
     code: 'GIG // 01',
-    version: 'v0.3.0 ACTIVE',
+    version: 'v1.6.0t ACTIVE',
     title: 'SmartSiri — AI Neural Upgrade for Siri',
     subtitle: 'Gemini & OpenAI-compatible AI engine injected directly into iOS Siri.',
     image: '../screenshots/banner_SmartSiri.jpg',
@@ -65,9 +65,7 @@ const GIGS_DATA = [
       'Packaged across Rootful, Rootless, and RootHide jailbreak architectures via 0xManda APT Repo.',
     ],
     gallery: [
-      { src: '../screenshots/Preview_SmartSiri1.jpg', caption: 'SmartSiri Preferences & Provider Config' },
-      { src: '../screenshots/Preview_SmartSiri2.jpg', caption: 'Live AI Response Inside Native Siri UI' },
-      { src: '../screenshots/Preview_SmartSiri3.jpg', caption: 'Custom Assistant Persona (Jarvis Mode)' },
+      { src: '../screenshots/Preview_SmartSiri1.webp', caption: 'SmartSiri Preferences & Provider Config' },
     ],
     links: [
       { label: 'LIVE DEPICTION', href: '../depictions/smartsiri.html', primary: true },
