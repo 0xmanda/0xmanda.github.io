@@ -65,7 +65,9 @@ const GIGS_DATA = [
       'Packaged across Rootful, Rootless, and RootHide jailbreak architectures via 0xManda APT Repo.',
     ],
     gallery: [
-      { src: '../screenshots/Preview_SmartSiri1.webp', caption: 'SmartSiri Preferences & Provider Config' },
+      { src: '../screenshots/Preview_SmartSiri1.webp', caption: 'Circle to Search — OCR, Text Selection & Translation' },
+      { src: '../screenshots/Preview_SmartSiri2.webp', caption: 'JARVIS Core — Ask AI, Web Research & Chat History' },
+      { src: '../screenshots/Preview_SmartSiri3.webp', caption: 'Voice AI & Image Generation — Device Controls' },
     ],
     links: [
       { label: 'LIVE DEPICTION', href: '../depictions/smartsiri.html', primary: true },
