@@ -3,67 +3,319 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SmartSiri</title>
+<meta name="theme-color" content="#10131d">
+<meta name="description" content="SmartSiri v1.6.0t upgrades Siri with Gemini and OpenAI-compatible AI, Circle to Search, JARVIS chat, web research, voice tools and image generation.">
+<title>SmartSiri — AI Upgrade for Siri</title>
 <style>
-:root{--bg:#fff;--fg:#1c1c22;--dim:#666873;--line:#dddde6;--link:#3b5bdb}
-@media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f7;--dim:#9a9ba6;--line:#2c2c34;--link:#9db8ff}}
-body{margin:0;padding:20px;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,sans-serif}
-main{max-width:640px;margin:auto}
-h1{margin:0;font-size:32px}
-h2{font-size:20px;margin:28px 0 8px;border-top:1px solid var(--line);padding-top:20px}
-p.sub,small{color:var(--dim)}
-.shots{display:flex;gap:12px;overflow-x:auto}
-.shots img{width:62%;max-width:240px;border-radius:22px;border:1px solid var(--line)}
-a{color:var(--link)}
-li{margin:4px 0}
+:root {
+  color-scheme: light dark;
+  --bg: #f7f8fc;
+  --surface: #fff;
+  --fg: #171923;
+  --dim: #626778;
+  --line: #dfe2eb;
+  --link: #315cce;
+  --accent: #526fe5;
+  --chip: #edf1ff;
+  --shadow: 0 12px 32px rgba(25, 35, 75, .08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0d14;
+    --surface: #141824;
+    --fg: #f1f3fa;
+    --dim: #a3a9bb;
+    --line: #2a3040;
+    --link: #9bb5ff;
+    --accent: #9bb5ff;
+    --chip: #202943;
+    --shadow: 0 12px 34px rgba(0, 0, 0, .22);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px 18px 40px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+main { width: 100%; max-width: 760px; margin: 0 auto; }
+.hero {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+h1 { margin: 12px 0 4px; font-size: clamp(30px, 7vw, 42px); line-height: 1.12; letter-spacing: -.035em; }
+.lead { margin: 10px 0 0; color: var(--dim); font-size: 17px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.meta span {
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--dim);
+  font-size: 12px;
+}
+.shots-wrap { margin: 22px 0 28px; }
+.shots-heading { margin: 0 0 10px; font-size: 14px; color: var(--dim); font-weight: 650; }
+.shots { display: flex; gap: 12px; overflow-x: auto; padding: 2px 1px 12px; scroll-snap-type: x mandatory; }
+.shots figure { flex: 0 0 min(72%, 260px); margin: 0; scroll-snap-align: start; }
+.shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.shots figcaption { margin: 8px 3px 0; color: var(--dim); font-size: 13px; line-height: 1.4; }
+section {
+  margin-top: 18px;
+  padding: 20px 21px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+}
+h2 { margin: 0 0 11px; font-size: 20px; line-height: 1.25; }
+h3 { margin: 17px 0 5px; font-size: 16px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { color: var(--dim); font-size: 14px; }
+.version { color: var(--accent); font-weight: 750; }
+.release { padding: 12px 0; border-top: 1px solid var(--line); }
+.release:first-of-type { border-top: 0; padding-top: 0; }
+.release h3 { margin: 0 0 5px; }
+.release ul { margin-top: 4px; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+footer { margin: 22px 4px 0; color: var(--dim); font-size: 12px; text-align: center; }
+@media (min-width: 620px) {
+  body { padding: 34px 24px 48px; }
+  .hero { padding: 28px; }
+  .shots figure { flex-basis: 230px; }
+}
 </style>
 </head>
 <body>
 <main>
-<h1>SmartSiri</h1>
-<p class="sub">Smarter Siri answers, powered by Gemini or any OpenAI-compatible API.</p>
-<div class="shots">
-<img src="../screenshots/Preview_SmartSiri1.webp" alt="SmartSiri v1.6 — Circle to Search with text selection, OCR, translation and Ask AI">
-<img src="../screenshots/Preview_SmartSiri2.webp" alt="SmartSiri v1.6 — JARVIS voice and vision AI, on-screen analysis, device controls and image generation">
-<img src="../screenshots/Preview_SmartSiri3.webp" alt="SmartSiri v1.6 — Ask AI chat with web research, source links and chat history">
+<header class="hero">
+  <span class="eyebrow">SmartSiri Release <span aria-label="version">1.6.0t</span></span>
+  <h1>SmartSiri</h1>
+  <p class="lead">An AI-powered upgrade for iOS Siri. Choose Gemini or an OpenAI-compatible provider, search what is on your screen, and use JARVIS for voice-aware assistance.</p>
+  <div class="meta">
+    <span>iOS 14.0+</span>
+    <span>Rootful</span>
+    <span>Rootless</span>
+    <span>RootHide</span>
+    <span>Package: com.0xmanda.smartsiri</span>
+  </div>
+</header>
+
+<div class="shots-wrap">
+  <p class="shots-heading">SMARTSIRI FEATURE PREVIEWS</p>
+  <div class="shots">
+    <figure>
+      <img src="../screenshots/Preview_SmartSiri1.webp" alt="SmartSiri v1.6.0t Circle to Search: long-press the Home Bar to select on-screen text or content, then Copy, Translate, Ask AI or search Google." fetchpriority="high">
+      <figcaption>Circle to Search — OCR, text selection, translation and Ask AI</figcaption>
+    </figure>
+    <figure>
+      <img src="../screenshots/Preview_SmartSiri2.webp" alt="SmartSiri JARVIS Core chat interface with AI answers, web research, source links, chat history, speech, copy and translation." loading="lazy">
+      <figcaption>JARVIS Core — Ask AI, web research and chat history</figcaption>
+    </figure>
+    <figure>
+      <img src="../screenshots/Preview_SmartSiri3.webp" alt="SmartSiri voice AI and image generation preview showing voice commands, generated artwork, device and app controls, Control Center toggle and audio visualizer." loading="lazy">
+      <figcaption>Voice AI &amp; Image Generation — device controls</figcaption>
+    </figure>
+  </div>
 </div>
 
-<h2>Features</h2>
-<ul>
-<li>Choose Gemini or an OpenAI-compatible provider, with your own API key, model and base URL.</li>
-<li>Fast Mode gives short answers and sends backup requests when slow. It uses more API quota.</li>
-<li>Answer all questions, or only sentences that start with a prefix word.</li>
-<li>Conversation memory for follow-up questions.</li>
-<li>Custom instructions to change the assistant’s name and style.</li>
-</ul>
+<section id="features">
+  <h2>Features</h2>
+  <h3>AI-powered Siri</h3>
+  <ul>
+    <li>Use Google Gemini or any OpenAI-compatible API endpoint with your own API key, model and custom base URL.</li>
+    <li>Choose an all-requests trigger or a prefix-only trigger to decide which Siri prompts are handled by SmartSiri.</li>
+    <li>Set a custom assistant name, persona and system instructions. Conversation memory supports follow-up questions.</li>
+    <li>Fast Mode produces concise answers and can send parallel backup requests when responses are slow. It may consume more API quota.</li>
+  </ul>
 
-<h2>Setup</h2>
-<ol>
-<li>Install SmartSiri and respring.</li>
-<li>Open Settings, then SmartSiri.</li>
-<li>Pick a provider, enter your API key and model, then ask Siri.</li>
-</ol>
+  <h3>Circle to Search</h3>
+  <ul>
+    <li>Long-press the Home Bar to open the screen-search interface.</li>
+    <li>Select or highlight visible text and content, then use Copy, Translate, Ask AI or Google Search.</li>
+    <li>Use the search panel for text and image context, with a draggable result panel and native text-selection behavior.</li>
+    <li>Pause in Games can disable the Home Bar gesture while a game is active; supported voice triggers remain available.</li>
+  </ul>
 
-<h2>Requirements</h2>
-<p>iOS 14.0 or later, a jailbreak (rootful, rootless or RootHide), PreferenceLoader, CCSupport, libSandy, an internet connection and your own API key.</p>
+  <h3>JARVIS, web research and chat history</h3>
+  <ul>
+    <li>Open Ask AI to ask questions about the current screen or enter a prompt manually.</li>
+    <li>Web search can use Google and fallback sources such as DuckDuckGo, Bing RSS and Wikipedia when supported search is unavailable.</li>
+    <li>View tappable source links and use Copy, Translate, Speech or Reply actions on responses.</li>
+    <li>Chat History stores up to 50 conversations, with up to 100 messages per conversation. Reopen or delete chats, or clear all saved chats with confirmation.</li>
+    <li>Chat history is stored locally and is hidden while the device is locked.</li>
+  </ul>
 
-<h2>Privacy</h2>
-<p>Your questions are sent to the AI provider you choose. Their terms, limits and fees apply.</p>
+  <h3>Voice, image generation and device actions</h3>
+  <ul>
+    <li>Use Speech output with the device's configured Siri voice when available, and stop playback when needed.</li>
+    <li>Generate images from supported voice prompts. The image-generation flow can use Nano Banana 3 and a Pollinations fallback, depending on availability.</li>
+    <li>Use supported actions to open apps, control the flashlight, volume and brightness, manage media playback, lock the device or return to the Home Screen.</li>
+    <li>CCSupport integration provides a Control Center toggle. A visual audio indicator appears during supported voice interactions.</li>
+  </ul>
+</section>
 
-<h2>Still in development</h2>
-<p>We’re sorry: SmartSiri is still under active development, so you may run into bugs, slow replies or wrong answers. Thank you for your patience and feedback.</p>
+<section id="setup">
+  <h2>Setup</h2>
+  <ol>
+    <li>Install the SmartSiri package that matches your jailbreak and respring if prompted.</li>
+    <li>Open <b>Settings → SmartSiri</b>.</li>
+    <li>Select Gemini or an OpenAI-compatible provider.</li>
+    <li>Enter your API key and model. For an OpenAI-compatible provider, also enter its base URL when required.</li>
+    <li>Use the available connection test, save your preferences, then invoke Siri or open Ask AI.</li>
+    <li>To start Circle to Search, long-press the Home Bar. Select on-screen content and choose an available action.</li>
+  </ol>
+  <p class="note">Provider access, model availability, API quotas and billing are controlled by the service you configure.</p>
+</section>
 
-<h2>Feedback</h2>
-<ul>
-<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=bug_report.yml">Report a bug</a></li>
-<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=feature_request.yml">Suggest a feature</a></li>
-<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=rating.yml">Rate SmartSiri</a></li>
-<li><a href="https://github.com/0xmanda/0xmanda.github.io/issues">Browse existing reports</a></li>
-</ul>
+<section id="requirements">
+  <h2>Requirements</h2>
+  <ul>
+    <li>iOS 14.0 or later and a supported jailbreak: Rootful, Rootless or RootHide.</li>
+    <li>MobileSubstrate, PreferenceLoader, CCSupport and libSandy.</li>
+    <li>Internet access and an API key for the AI provider you choose.</li>
+  </ul>
+</section>
 
-<h2>Changelog</h2>
-<p><b>0.3.0</b>: First release on the 0xmanda repo.</p>
-<small>Developed by 0xmanda. Not affiliated with Apple, Google or OpenAI.</small>
+<section id="privacy">
+  <h2>Privacy &amp; limitations</h2>
+  <p>Prompts and relevant screen context are sent to the AI provider or search service used for a request. Their privacy policies, terms, usage limits and fees apply. Do not send passwords, private keys or other sensitive information.</p>
+  <p>Chat History is stored locally on the device. It is hidden while the device is locked. Clearing a conversation removes that saved conversation from SmartSiri's local history.</p>
+  <p class="note">SmartSiri is under active development. Behavior can vary by iOS version, jailbreak environment, provider and network availability. AI-generated answers and search summaries can be incomplete or incorrect; verify important information.</p>
+</section>
+
+<section id="changelog">
+  <h2>Changelog</h2>
+  <div class="release">
+    <h3><span class="version">1.6.0t</span> — Ask AI Chat History</h3>
+    <ul>
+      <li>Added History and New Chat controls to Ask AI.</li>
+      <li>Reopen or delete individual conversations, or clear all saved chats with a two-step confirmation.</li>
+      <li>Stores up to 50 conversations and 100 messages per conversation locally on the device.</li>
+      <li>Chat history is hidden while the device is locked. An unfinished reply is not saved if the chat is closed before it completes.</li>
+    </ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">1.5.0t</span> — Web Search &amp; Speech Improvements</h3>
+    <ul>
+      <li>Made AI replies more direct and refined Speech output.</li>
+      <li>Added DuckDuckGo, Bing RSS and Wikipedia search fallbacks when supported Google search is unavailable.</li>
+      <li>Added tappable source links; long-press a link to copy it. Copy also includes links.</li>
+    </ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">1.4.0t</span> — Siri Voice &amp; Device Actions</h3>
+    <ul>
+      <li>Added Speech controls, including Stop, and support for the configured Siri voice when available.</li>
+      <li>Added supported actions for opening apps, flashlight, volume, brightness, media playback, locking the device and returning to the Home Screen.</li>
+      <li>Actions requested from the Lock Screen require normal device authentication.</li>
+    </ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">1.3.0t</span> — Ask AI Chat</h3>
+    <ul>
+      <li>Added the JARVIS chat interface with Copy, Translate, Speech and Reply actions.</li>
+      <li>Added source labels and recent date/time context for follow-up questions.</li>
+      <li>Prevented the display from automatically locking while SmartSiri is in use.</li>
+    </ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">1.2.x</span> — Ask AI &amp; Interface Refinements</h3>
+    <ul>
+      <li>Added manual Ask AI chat with keyboard input.</li>
+      <li>Refined text selection, chat layout, keyboard handling and the Ask AI button's Dock movement.</li>
+      <li>Added local diagnostic logging and limited background monitoring to periods when the overlay is active.</li>
+    </ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.10.x</span> — Image Generation</h3>
+    <ul>
+      <li>Added image-generation prompts through supported voice commands.</li>
+      <li>Added a Pollinations fallback when the primary image-generation request is unavailable or rejected.</li>
+      <li>Added an animated gradient background while the SmartSiri overlay is open.</li>
+    </ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.9.x</span> — Circle to Search, Selection &amp; Performance</h3>
+    <ul>
+      <li>Improved landscape handling, Home Bar gestures, screen capture and overlay cleanup.</li>
+      <li>Added Pause in Games, refined glass styling, touch animations and haptic feedback.</li>
+      <li>Added native text selection, an expanded language picker and translation controls.</li>
+      <li>Improved Ask AI with web-search context and actions on selected text.</li>
+    </ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.8.0</span> — Glass Interface</h3>
+    <ul><li>Added clear-glass styling for Circle to Search buttons and context menus, plus button bounce and menu-opening animations.</li></ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.7.0</span> — Circle to Search Animations</h3>
+    <ul><li>Reworked selection animation, glowing strokes, the floating action menu and draggable result panel.</li></ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.6.0</span> — Voice &amp; Gesture Improvements</h3>
+    <ul><li>Added Home Bar long-press support, system-language handling for Ask AI and Translate, and improved screen context sent with requests.</li></ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.5.x</span> — Voice Triggers &amp; Screen Tools</h3>
+    <ul><li>Added voice commands for Circle to Search and screen questions, plus Write with Siri prompts that create drafts and copy them to the clipboard.</li></ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.4.0</span> — SmartSiri &amp; Circle to Search</h3>
+    <ul><li>Renamed the project to SmartSiri and integrated Circle to Search with Copy, Copy All, Google, Translate and Ask AI actions.</li></ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.3.0</span> — Faster AI Responses</h3>
+    <ul><li>Reused the network session, warmed up the connection when Siri loads and added Fast Mode with parallel backup requests and shorter answers.</li></ul>
+  </div>
+  <div class="release">
+    <h3><span class="version">0.2.x</span> — AI Answers &amp; Preferences</h3>
+    <ul><li>Added Gemini and OpenAI-compatible API support, configurable provider settings, all-requests and prefix-only modes, conversation memory, custom instructions, a Preferences bundle, API connection test and Control Center toggle.</li></ul>
+  </div>
+  <p class="note">Release notes summarize the project's documented development history. Feature availability can vary by device, iOS version, jailbreak and provider.</p>
+</section>
+
+<section id="feedback">
+  <h2>Feedback &amp; support</h2>
+  <ul>
+    <li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=bug_report.yml">Report a bug</a></li>
+    <li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=feature_request.yml">Suggest a feature</a></li>
+    <li><a href="https://github.com/0xmanda/0xmanda.github.io/issues/new?template=rating.yml">Rate SmartSiri</a></li>
+    <li><a href="https://github.com/0xmanda/0xmanda.github.io/issues">Browse existing reports</a></li>
+    <li><a href="https://0xmanda.github.io/">Visit 0xManda Repository</a></li>
+  </ul>
+</section>
+
+<footer>
+  Developed by 0xmanda. Not affiliated with Apple, Google, OpenAI or other service providers.
+</footer>
 </main>
 </body>
 </html>
