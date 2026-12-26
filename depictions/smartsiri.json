@@ -18,16 +18,16 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri1.jpeg",
-              "accessibilityText": "SmartSiri v1.6 — Circle to Search on iOS"
+              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri1.webp",
+              "accessibilityText": "SmartSiri Preview 1"
             },
             {
-              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri2.jpeg",
-              "accessibilityText": "SmartSiri v1.6 — Voice and Vision AI (JARVIS)"
+              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri2.webp",
+              "accessibilityText": "SmartSiri Preview 2"
             },
             {
-              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri3.jpeg",
-              "accessibilityText": "SmartSiri v1.6 — Ask AI Chat and Web Research"
+              "url": "https://0xmanda.github.io/screenshots/Preview_SmartSiri3.webp",
+              "accessibilityText": "SmartSiri Preview 3"
             }
           ]
         },
